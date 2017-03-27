@@ -1,12 +1,12 @@
 File Format
 
-All of the .sblwp files are compressed using standard yaz0 compression. Once decompressed, the files have the following format:
+All of the .sblwp files are compressed using standard yaz0 compression. Unknown values have been checked against all files contained in Breath of the Wild and they are unchanging. Once decompressed, the files have the following format:
 
 Header
 
     /* 0x00 */ public string Magic; // PrOD
     /* 0x04 */ public int Unknown0; // Always 0x01000000 <- Version byte with 3 bytes padding?
-    /* 0x08 */ public int Unknown1; // Value of 1 (even in empty sblwps)
+    /* 0x08 */ public int Unknown1; // Always 0x00000001
     /* 0x0C */ public int Unknown2; // ThisVal + 0x10 = start of string data (not offset to string table, but to actual string data)
     /* 0x10 */ public int FileSize;
     /* 0x14 */ public int EntryCount; // Number of InstanceHeader entries in the file.
